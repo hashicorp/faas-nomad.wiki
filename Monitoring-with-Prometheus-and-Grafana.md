@@ -2,7 +2,7 @@
 If you are not using the provided Terraform module, you will need to locate the node which Grafana is running on, assuming you have not changed the job file the port will be `3000`.
 To log into Grafana use the default username and password `admin.`
 
-![](/images/grafana_login.png)
+![](/faas-nomad/images/images/grafana_login.png)
 
 Once you have successfully logged in, the next step is to create a data source for the Prometheus server.
 
